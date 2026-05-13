@@ -12,7 +12,7 @@ Sharma, A., Kapoor, P., Gautam, A., Chaudhary, K., Kumar, R., Chauhan, J. S., Ty
 
 https://doi.org/10.1038/srep01607
 
-This tool and dataset is also available on Zenodo-
+This tool and dataset is also available on Zenodo: https://doi.org/10.5281/zenodo.20151219
 
 
 ## About the Research
